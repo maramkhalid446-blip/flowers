@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>complete responsive flower website design tutorial</title>
+    
+	<!-- font awesome cdn link -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+	
+	<!--custom css file link -->
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- header section starts -->
+
+<header>
+
+    <input type="checkbox" name="About us page" id="toggler"> 
+	<label for="toggler" class="fas fa-bars"></label>
+	
+    <a href="#" class="logo" alt="website logo" >flower<span>.</span></a>
+	
+	<nav class="navbar">
+	    <a href="flowers.html">home</a>
+		<a href="About.html">about</a>
+		<a href="products.html">products</a>
+		<a href="Review.html">review</a>
+		<a href="Contact.html">contact</a>
+    </nav>
+	
+	<div class="icons">
+	    <a href="#" class="fas fa-heart"></a>
+		<a href="#" class= "fas fa-shopping-cart"></a>
+		<a href="#" class="fas fa-user"></a>
+	</div>
+</header>
+   
+   
+<!-- header section ends -->	
+
+<section class="about" id="about">
+
+    <h1 class="heading"> <span> about </span> us </h1>
+	
+	<div class="row">
+	
+	   <div class="video-container">
+	       <video src="NoCopyrightVideo.mp4" loop autoplay muted alt="girl walking in garden full of flowers" ></video>
+		   <h3>best flower sellers</h3>
+	    </div>
+		
+		<div class="content">
+		<h3>why choose us?</h3>
+		<p>Flower was established in the year 1994. Our journey started with a small store and one vision, which is to provide the best products and services to our valued customers. Through dedication and innovative thinking, we have been able to build a solid reputation and leadership position in the e-commerce industry.
+
+As we have become the first store in the United Arab Emirates, where we have more than 20 years of experience with a good reputation and great fame. We have succeeded in opening many branches in the GCC countries and the Kingdom of Saudi Arabia, thanks to the commitment and renewed innovation of our products.</p>
+		<a href="#" class="btn">learn more</a>
+		</div>
+		
+	</div>	
+	
+</section>
+
+<!-- about section ends -->
+
+<!--footer section starts-->
+
+<section class="footer">
+
+    <div class="box-container">
+	
+	    <div class="box">
+		     <h3>quick links</h3>
+		     <a href="flowers.html">home</a>
+		     <a href="About.html">about</a>
+		     <a href="products.html">products</a>
+		     <a href="Review.html">review</a>
+		     <a href="Contact.html">contact</a>
+		</div>
+		
+		
+		<div class="box">
+		     <h3>Branches</h3>
+		     <a href="#">Dammam</a>
+		     <a href="#">Riyadh</a>
+		     <a href="#">Jeddah</a>
+		     <a href="#">Abha</a>
+		</div>
+		
+		<div class="box">
+		     <h3>contact info</h3>
+		     <a href="#">+123-456-7890</a>
+		     <a href="#">flowerCS@hotmail.com</a>
+		     <a href="#">Saudi Arabia, Khobar -01345679</a>
+			 <img src="payment.jpg" loading="lazy" alt="payment method">
+		</div>
+
+	    <div class="credit"> created by <span> Maram Alsalman </span>
+		<class="credit"><br> Refences : W3Schools <span>Mr.web designer</span></div>
+	</div>
+
+</section>
+
+<!--footer section ends-->
+<script>
+    // Toggle the hamburger menu when clicking the hamburger icon
+    const toggler = document.getElementById('toggler');
+    const navbar = document.querySelector('.navbar');
+
+    toggler.addEventListener('change', () => {
+        if (toggler.checked) {
+            navbar.style.display = 'block'; // Show the navbar
+        } else {
+            navbar.style.display = 'none'; // Hide the navbar
+        }
+    });
+
+    // Add event listener to the "Learn More" button to display an alert
+    const learnMoreButton = document.getElementById('learn-more');
+    learnMoreButton.addEventListener('click', () => {
+        alert('Stay tuned for more exciting updates!');
+    });
+
+    // Display cart item count on cart icon (Dynamic feature)
+    let cartItemCount = 0;
+    const cartIcon = document.getElementById('cart-icon');
+    cartIcon.addEventListener('click', () => {
+        cartItemCount++;
+        alert(`You have ${cartItemCount} item(s) in your cart!`);
+    });
+
+    // Heart icon click event
+    const heartIcon = document.getElementById('heart-icon');
+    heartIcon.addEventListener('click', () => {
+        alert('You have added an item to your wishlist!');
+    });
+
+    // User icon click event
+    const userIcon = document.getElementById('user-icon');
+    userIcon.addEventListener('click', () => {
+        alert('User profile page will be opened soon!');
+    });
+</script>
+</body>
+</html>
+

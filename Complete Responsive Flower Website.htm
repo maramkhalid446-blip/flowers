@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Responsive Flower Website</title>
+    
+    <!-- Font Awesome CDN Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Custom CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header Section Starts -->
+<header>
+    <input type="checkbox" id="toggler"> 
+    <label for="toggler" class="fas fa-bars"></label>
+    
+    <a href="flowers.html" class="logo" alt="website logo">flower<span>.</span></a>
+
+     <!-- ✅ Search Box Added Here -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search flowers...">
+        <button onclick="searchFlowers()" class="fas fa-search"></button>
+    </div>
+    <!-- End Search Box -->
+    
+    <nav class="navbar">
+        <a href="flowers.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="review.html">Review</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+        <a href="cart.html" class="fas fa-shopping-cart"></a>
+        <a href="login.html" class="icon">👤</a>
+    </div>
+</header>
+<!-- Header Section Ends -->
+
+<!-- Home Section Starts -->
+<section class="home" id="home">
+    <div class="content">
+        <h3>Fresh Flowers</h3>
+        <span>Natural & Beautiful Flowers</span>
+        <p>Welcome to our online flower shop! We offer a wide variety of fresh, beautiful flowers for every occasion, from birthdays and weddings to special surprises. Our goal is to make flower shopping easy, fast, and enjoyable, with high-quality products and reliable delivery to your doorstep.</p>
+        <a href="products.html" class="btn">Shop Now</a>
+    </div>
+</section>
+<!-- Home Section Ends -->
+
+<!-- Footer Section Starts -->
+<section class="footer">
+    <div class="box-container">
+        <div class="box">
+            <h3>Quick Links</h3>
+            <a href="flowers.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="review.html">Review</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="box">
+            <h3>Branches</h3>
+            <a href="#">Dammam</a>
+            <a href="#">Riyadh</a>
+            <a href="#">Jeddah</a>
+            <a href="#">Abha</a>
+        </div>
+        <div class="box">
+            <h3>Contact Info</h3>
+            <a href="#">+123-456-7890</a>
+            <a href="mailto:flowerCS@hotmail.com">flowerCS@hotmail.com</a>
+            <a href="#">Saudi Arabia, Khobar - 01345679</a>
+            <img src="payment.jpg" loading="lazy" alt="Payment Methods">
+        </div>
+    </div>
+    <div class="credit">Created by <span>Maram Alsalman</span></div>
+</section>
+<!-- Footer Section Ends -->
+
+<!-- JavaScript for Mobile Navigation -->
+<script>
+    document.getElementById("toggler").addEventListener("change", function () {
+        let navbar = document.querySelector(".navbar");
+        if (this.checked) {
+            navbar.style.display = "block";
+        } else {
+            navbar.style.display = "none";
+        }
+    });
+    function searchFlowers() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let products = document.querySelectorAll(".product");
+
+    products.forEach(product => {
+        let name = product.querySelector("h3").innerText.toLowerCase();
+        if (name.includes(input)) {
+            product.style.display = "block";
+        } else {
+            product.style.display = "none";
+        }
+    });
+}
+</script>
+</body>
+</html>

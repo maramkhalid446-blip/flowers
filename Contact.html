@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>complete responsive flower website design tutorial</title>
+    
+	<!-- font awesome cdn link -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+	
+	<!--custom css file link -->
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- header section starts -->
+
+<header>
+
+    <input type="checkbox" name="Contact us page" id="toggler"> 
+	<label for="toggler" class="fas fa-bars"></label>
+	
+    <a href="#" class="logo" alt="website logo">flower<span>.</span></a>
+	
+	<nav class="navbar">
+	    <a href="flowers.html">home</a>
+		<a href="About.html">about</a>
+		<a href="Products.html">products</a>
+		<a href="Review.html">review</a>
+		<a href="Contact.html">contact</a>
+    </nav>
+	
+	<div class="icons">
+	    <a href="#" class="fas fa-heart"></a>
+		<a href="#" class="fas fa-shopping-cart"></a>
+		<a href="#" class="fas fa-user"></a>
+	</div>
+</header>
+   
+   
+<!-- header section ends -->	
+
+<!-- contact section starts -->
+
+<section class="contact" id="contact">
+
+    <h1 class="heading"> <span> contact </span> us </h1>
+	
+	<div class="row">
+	
+	    
+		<form action="customerserviceform">
+		     <input type="text" placeholder="name" class="box">
+			 <input type="email" placeholder="email" class="box">
+			 <input type="number" placeholder="number" class="box">
+			 <textarea name="writename" class="box" placeholder="message" id="nationalID" cols="30" rows="10"></textarea>
+			 <input type="submit" value="send message" class="btn">
+		</form>
+		
+		<div class="image">
+		    <img src="office2.jpeg" alt="annimation of office">
+		</div>
+	    
+	</div>
+
+</section>
+
+<!-- contact section ends -->
+
+<!--footer section starts-->
+
+<section class="footer">
+
+    <div class="box-container">
+	
+	    <div class="box">
+		     <h3>quick links</h3>
+		     <a href="flowers.html">home</a>
+		     <a href="About.html">about</a>
+		     <a href="Products.html">products</a>
+		     <a href="Review.html">review</a>
+		     <a href="Contact.html">contact</a>
+		</div>
+		
+		
+		<div class="box">
+		     <h3>Branches</h3>
+		     <a href="#">Dammam</a>
+		     <a href="#">Riyadh</a>
+		     <a href="#">Jeddah</a>
+		     <a href="#">Abha</a>
+		</div>
+		
+		<div class="box">
+		     <h3>contact info</h3>
+		     <a href="#">+123-456-7890</a>
+		     <a href="#">flowerCS@hotmail.com</a>
+		     <a href="#">Saudi Arabia, Khobar -01345679</a>
+			 <img src="payment.jpg" loading="lazy" alt="payment method">
+		</div>
+
+	    <div class="credit"> created by <span> Maram Alsalman </span></div>
+	</div>
+
+</section>
+
+<!--footer section ends-->
+<script>
+    // Toggle the navigation menu visibility when the checkbox is clicked
+    const toggler = document.getElementById('toggler');
+    const navbar = document.querySelector('.navbar');
+
+    toggler.addEventListener('change', () => {
+        if (toggler.checked) {
+            navbar.style.display = 'block'; // Show the navbar
+        } else {
+            navbar.style.display = 'none'; // Hide the navbar
+        }
+    });
+
+    // Form validation function
+    function validateForm() {
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
+        const message = document.getElementById('message').value;
+
+        if (name === '' || email === '' || phone === '' || message === '') {
+            alert("All fields are required!");
+            return false;
+        }
+        
+        // Simple email validation
+        const emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/;
+        if (!email.match(emailPattern)) {
+            alert("Please enter a valid email address.");
+            return false;
+        }
+
+        // Optional: Add more validations as needed (e.g., phone number length check)
+        
+        return true; // Submit the form if everything is valid
+    }
+</script>
+</body>
+</html>
